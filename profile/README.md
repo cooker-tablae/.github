@@ -41,6 +41,6 @@ Réservez vos repas, un restaurant du quartier les cuisine, vous passez les pren
 
 <div align="center">
 
-[cook.tablae.com](https://cook.tablae.com) · [Questions fréquentes](https://cook.tablae.com/faq) · [Contact](https://cook.tablae.com/contact) · [Tablae](https://tablae.com)
+[cook.tablae.com](https://cook.tablae.com) · [Questions fréquentes](https://cook.tablae.com/faq) · [Contact](https://cook.tablae.com/contact) · [Tablae](https://tablae.com) · [YouTube](https://www.youtube.com/@CookerTablae)
 
 </div>
